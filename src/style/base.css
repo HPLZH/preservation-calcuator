@@ -1,0 +1,9 @@
+.container {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr;
+    -webkit-user-select: none;
+    user-select: none;
+    width: fit-content;
+    margin: auto;
+}

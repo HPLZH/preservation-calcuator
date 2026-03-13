@@ -1,0 +1,55 @@
+/* Shapes.css */
+.shape-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-size: 2rem;
+}
+
+/* 三角形样式 */
+.triangle {
+    width: 3.464cap;
+    height: 3cap;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #64cdff;
+}
+
+/* 正方形样式 */
+.square {
+    width: 3cap;
+    height: 3cap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #b873ff;
+}
+
+/* 数值显示样式 */
+.value-text {
+    position: absolute;
+    color: white;
+    font-weight: bold;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+/* 调整三角形中文字的位置 */
+.triangle .value-text {
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* 演示布局样式 */
+.shapes-demo {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
